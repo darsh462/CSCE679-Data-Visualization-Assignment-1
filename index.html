@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSCE 679 - Assignment 1 | Hong Kong Monthly Temperature Matrix</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <!-- D3 v7 -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="title">
+      <h1>Hong Kong Monthly Temperature Matrix (Last 10 Years)</h1>
+      <p class="subtitle">
+        Click anywhere on the matrix to toggle background encoding:
+        <span id="encodingLabel" class="pill">MAX</span>
+        (tooltip shows daily values; mini chart shows daily trends).
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="viz"></div>
+  </main>
+
+  <!-- Tooltip -->
+  <div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
